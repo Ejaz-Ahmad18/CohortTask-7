@@ -1,0 +1,60 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: boder-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+     height: 100%;
+     width: 100%;
+      background-color:#022334;
+      font-size: 32px;
+      color: white;
+      text-transform: uppercase;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    gap: 10px;
+   
+    grid-template-columns: 35% 1fr;
+    grid-template-rows: 70px 40% 1fr;
+    grid-template-areas: "card1 card1"
+                         "card2 card3"
+                         "card4 card4";
+    
+    
+}
+.card1{
+   grid-area: card1;
+    background-color: darkred;
+    text-align: center;
+}
+.card2{
+      grid-area: card2; 
+    background-color: darkorchid;
+    /* background-image: url(https://i.pinimg.com/1200x/4c/94/ac/4c94ac94b346ba18821a9a4f393d8751.jpg); */
+    background-size: cover;
+    background-position: center;
+
+}
+.card3{
+        grid-area: card3;
+    background-color: darkorange;
+     text-align: center;
+    /* background-image: url(https://i.pinimg.com/736x/24/16/dc/2416dc370749c426dd7dff58a4bdd2d7.jpg); */
+     background-size: cover;
+     background-position: center;
+}
+.card4{
+       grid-area: card4;
+        text-align: center;
+    background-color: deeppink;
+     background-size: cover;
+     background-repeat: no-repeat;
+    
+   
+     /* bagckground-image: url(https://i.pinimg.com/1200x/96/bb/8b/96bb8b9ca26bf5f23f310efbccb9ae3a.jpg); */
+}
